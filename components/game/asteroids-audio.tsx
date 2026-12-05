@@ -173,7 +173,7 @@ export class AsteroidsAudio {
   /**
    * Create a distortion curve for waveshaper
    */
-  private makeDistortionCurve(amount: number): Float32Array {
+  private makeDistortionCurve(amount: number): Float32Array<ArrayBuffer> {
     const samples = 44100
     const curve = new Float32Array(samples)
     const deg = Math.PI / 180
